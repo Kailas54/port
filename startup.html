@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Improps - Oru Kerala Startup</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="startup.css">
+</head>
+
+<body>
+
+    <!-- Atmospheric Background -->
+    <div class="background-wrapper">
+        <!-- Hidden Image Layer (Revealed on Hover) -->
+        <div class="bg-image"
+            style="background-image: url('./tea-form-cameron-highlands-sunrise-landscape-hills-5760x3840-1357.jpg');">
+        </div>
+
+        <!-- Canvas for Fluid Reveal Effect -->
+        <canvas id="reveal-canvas"></canvas>
+        <div class="bg-terrain"></div> <!-- CSS only representation -->
+    </div>
+
+    <!-- ... (rest of the file) ... -->
+
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-link">
+                <span class="nav-icon">●</span>
+                <span>ABOUT</span>
+            </a>
+            <a href="#" class="nav-link">
+                <span class="nav-icon">+</span>
+                <span>SERVICES</span>
+            </a>
+            <a href="#" class="nav-link">
+                <span class="nav-icon">+</span>
+                <span>WORK</span>
+            </a>
+            <a href="#" class="nav-link">
+                <span class="nav-icon">●</span>
+                <span>CONTACT</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <!-- Large Background Text -->
+            <div class="hero-bg-text">IMPROPS</div>
+
+            <div class="container hero-container">
+
+                <!-- Social Proof -->
+                <div class="social-proof fade-in-up">
+                    <div class="avatar-group">
+                        <img src="https://i.pravatar.cc/100?img=33" alt="Client">
+                        <img src="https://i.pravatar.cc/100?img=12" alt="Client">
+                        <img src="https://i.pravatar.cc/100?img=59" alt="Client">
+                    </div>
+                    <span>Trusted by innovative businesses.</span>
+                </div>
+
+                <!-- Headline -->
+                <h1 class="hero-title fade-in-up delay-1">
+                    Oru <span class="highlight-kerala">Kerala</span> <span class="italic-serif">Startup.</span>
+                </h1>
+
+                <p class="hero-subtitle fade-in-up delay-2">
+                    Improps delivers world-class IT solutions rooted in simplicity and innovation.<br>
+                    Building the future of digital experiences from God's Own Country.
+                </p>
+
+                <!-- CTA Button -->
+                <a href="#" class="app-store-btn fade-in-up delay-3">
+                    <i class="ri-rocket-line"></i> Start Your Project
+                </a>
+
+                <!-- Glass Cards Interface -->
+                <div class="glass-interface fade-in-up delay-4">
+
+                    <!-- Main Card -->
+                    <div class="glass-card main-card">
+                        <div class="card-content">
+                            <h3>Elevating brands <br>with digital excellence.</h3>
+                        </div>
+                        <div class="progress-circle p-85">
+                            <svg viewBox="0 0 36 36" class="circular-chart">
+                                <path class="circle-bg"
+                                    d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                <path class="circle" stroke-dasharray="98, 100"
+                                    d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            </svg>
+                            <div class="percentage">98%</div>
+                        </div>
+                    </div>
+
+                    <!-- Floating List Items -->
+                    <div class="floating-cards">
+                        <div class="glass-pill pill-1">
+                            <div class="icon-box yellow">
+                                <i class="ri-layout-3-line"></i>
+                            </div>
+                            <div class="pill-text">
+                                <h4>Web Development</h4>
+                                <span>Modern & Responsive</span>
+                            </div>
+                            <div class="mini-progress yellow-text">
+                                <i class="ri-check-double-line" style="font-size: 1.2rem;"></i>
+                            </div>
+                        </div>
+
+                        <div class="glass-pill pill-2">
+                            <div class="icon-box green">
+                                <i class="ri-smartphone-line"></i>
+                            </div>
+                            <div class="pill-text">
+                                <h4>App Solutions</h4>
+                                <span>iOS & Android</span>
+                            </div>
+                            <div class="mini-progress green-text">
+                                <i class="ri-check-double-line" style="font-size: 1.2rem;"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Bento Section -->
+        <section class="projects-section">
+            <div class="container">
+                <div class="bento-grid">
+
+                    <!-- Card 1: Intro/Greeting -->
+                    <div class="bento-card card-intro">
+                        <div class="card-header">
+                            <span class="badge">Portfolio</span>
+                            <div class="dots-control">
+                                <span></span><span></span>
+                            </div>
+                        </div>
+                        <h2>Crafting<br>Digital<br>Stories</h2>
+                        <div class="console-text">
+                            > initializing_projects...<br>
+                            > status: innovative
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Metrics -->
+                    <div class="bento-card card-metrics">
+                        <div class="metric-header">
+                            <i class="ri-code-box-line"></i>
+                            <span>Lines of Code Shipped</span>
+                        </div>
+                        <div class="big-number">842k+</div>
+                        <div class="gauge-container">
+                            <svg viewBox="0 0 36 36" class="gauge-chart">
+                                <path class="gauge-bg" d="M2,28 A 16,16 0 1,1 34,28" />
+                                <path class="gauge-fill" stroke-dasharray="85, 100" d="M2,28 A 16,16 0 1,1 34,28" />
+                            </svg>
+                            <div class="gauge-center">
+                                <span class="label">Efficiency</span>
+                                <span class="value">99%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Tech Stack Matrix -->
+                    <div class="bento-card card-stack">
+                        <div class="card-header">
+                            <span class="title">Tech Stack Matrix</span>
+                            <i class="ri-stack-line"></i>
+                        </div>
+                        <div class="stack-list">
+                            <div class="stack-item"><span>React / Next.js</span><span class="lvl">A+</span></div>
+                            <div class="stack-item"><span>Node / Express</span><span class="lvl">A</span></div>
+                            <div class="stack-item"><span>Flutter</span><span class="lvl">S</span></div>
+                            <div class="stack-item"><span>Python / AI</span><span class="lvl">B+</span></div>
+                            <div class="stack-item"><span>UI / UX Design</span><span class="lvl">S</span></div>
+                        </div>
+                        <div class="spectrum-bar"></div>
+                    </div>
+
+                    <!-- Card 4: Main Project Showcase (Wide) -->
+                    <div class="bento-card card-showcase">
+                        <!-- Abstract Visual representation of a project -->
+                        <div class="project-visual">
+                            <div class="floating-ui ui-1"></div>
+                            <div class="floating-ui ui-2"></div>
+                            <div class="floating-ui ui-3"></div>
+                            <div class="center-focus">
+                                <span>Recent Work</span>
+                                <h3>FinTech Reimagined</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Global Reach -->
+                    <div class="bento-card card-global">
+                        <div class="card-header">
+                            <i class="ri-global-line"></i>
+                            <span>Global Reach</span>
+                        </div>
+                        <div class="map-dots">
+                            <!-- Simple CSS Grid Dots Map representation -->
+                            <div class="dot" style="top: 30%; left: 20%;"></div>
+                            <div class="dot" style="top: 40%; left: 45%;"></div>
+                            <div class="dot active" style="top: 45%; left: 70%;"></div> <!-- Kerala -->
+                            <div class="dot" style="top: 35%; left: 75%;"></div>
+                        </div>
+                        <div class="coords">
+                            9.9312° N, 76.2673° E<br>
+                            <span class="highlight">Kochi, Kerala</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Services/Departments Section -->
+        <section class="services-section">
+            <div class="container">
+                <!-- Large Background Text -->
+                <div class="services-bg-text">SERVICES</div>
+
+                <div class="services-grid">
+                    <!-- Service Card 1: Define -->
+                    <div class="service-card">
+                        <div class="service-image">
+                            <div class="abstract-shape"></div>
+                            <i class="ri-compass-3-line service-overlay-icon"></i>
+                        </div>
+                        <h3>Define</h3>
+                        <p>Laying the foundation with strategy, style and structure. From brand discovery to visual
+                            direction, everything starts here.</p>
+                    </div>
+
+                    <!-- Service Card 2: Design -->
+                    <div class="service-card">
+                        <div class="service-image">
+                            <div class="abstract-shape"></div>
+                            <i class="ri-palette-line service-overlay-icon"></i>
+                        </div>
+                        <h3>Design</h3>
+                        <p>Crafting clear, bold and personality-driven interfaces. High-fidelity UI with motion and
+                            intent, straight from Figma.</p>
+                    </div>
+
+                    <!-- Service Card 3: Develop -->
+                    <div class="service-card">
+                        <div class="service-image">
+                            <div class="abstract-shape"></div>
+                            <i class="ri-code-s-slash-line service-overlay-icon"></i>
+                        </div>
+                        <h3>Develop</h3>
+                        <p>Bringing design to life in Webflow, smooth, responsive and accessible. From CMS to
+                            micro-interactions: fully functional and future-proof.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- GSAP for Smooth Entrance -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+        // Fluid Reveal Effect using Canvas
+        const canvas = document.getElementById('reveal-canvas');
+        const ctx = canvas.getContext('2d');
+
+        let width, height;
+        let points = [];
+
+        // Configuration
+        const TRAIL_LENGTH = 40; // Number of points to keep
+        const POINT_LIFETIME = 60; // Frames
+        const BRUSH_SIZE = 120; // Base radius
+
+        function resize() {
+            width = window.innerWidth;
+            height = window.innerHeight;
+            canvas.width = width;
+            canvas.height = height;
+        }
+
+        window.addEventListener('resize', resize);
+        resize();
+
+        // Track Mouse
+        const mouse = { x: -1000, y: -1000 };
+        let isHovering = false;
+
+        const heroSection = document.querySelector('.hero-section');
+
+        // Update mouse position
+        document.addEventListener('mousemove', (e) => {
+            if (!heroSection) return;
+
+            const rect = heroSection.getBoundingClientRect();
+            // Check if within bounds
+            if (e.clientY >= rect.top && e.clientY <= rect.bottom) {
+                mouse.x = e.clientX;
+                mouse.y = e.clientY;
+                isHovering = true;
+            } else {
+                isHovering = false;
+            }
+        });
+
+        // Handle leaving the window/document
+        document.addEventListener('mouseleave', () => {
+            isHovering = false;
+        });
+
+        function animate() {
+            // Add new point if hovering (continuous reveal)
+            if (isHovering) {
+                points.push({
+                    x: mouse.x,
+                    y: mouse.y,
+                    age: 0,
+                    radius: BRUSH_SIZE
+                });
+            }
+
+            // 1. Draw the Base Gradient (Fog)
+            // We redraw this every frame to "fill in" the holes as points die
+            const g = ctx.createLinearGradient(0, 0, 0, height);
+            g.addColorStop(0, '#f0f8ff');
+            g.addColorStop(0.4, '#e3f6f5');
+            g.addColorStop(0.7, '#d0e8d0');
+            g.addColorStop(1, '#3a5a40');
+
+            ctx.globalCompositeOperation = 'source-over';
+            ctx.fillStyle = g;
+            ctx.fillRect(0, 0, width, height);
+
+            // 2. Erase the Fog (Reveal Image)
+            // Use 'destination-out' to make pixels transparent
+            ctx.globalCompositeOperation = 'destination-out';
+            ctx.filter = 'blur(20px)'; // Smooth, watery edges
+
+            for (let i = 0; i < points.length; i++) {
+                const p = points[i];
+                const lifePercent = p.age / POINT_LIFETIME;
+
+                if (lifePercent >= 1) {
+                    points.splice(i, 1);
+                    i--;
+                    continue;
+                }
+
+                // Opacity fades as it gets older -> Fog returns
+                // Size shrinks slightly to close the water
+                const currentRadius = p.radius * (1 - lifePercent * 0.5);
+                const alpha = 1 - lifePercent; // Fade out
+
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, currentRadius, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(0, 0, 0, ${alpha})`;
+                ctx.fill();
+
+                p.age++;
+            }
+
+            ctx.filter = 'none'; // Reset filter
+            requestAnimationFrame(animate);
+        }
+
+        animate();
+
+        // Simple entrance animations
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // Header
+            gsap.from('.navbar', {
+                y: -50,
+                opacity: 0,
+                duration: 1,
+                ease: 'power3.out'
+            });
+
+            // Social Proof
+            gsap.from('.social-proof', {
+                y: 30,
+                opacity: 0,
+                duration: 1,
+                delay: 0.2,
+                ease: 'power3.out'
+            });
+
+            gsap.from('.hero-title', {
+                y: 40,
+                opacity: 0,
+                duration: 1,
+                delay: 0.4,
+                ease: 'power3.out'
+            });
+
+            gsap.from('.hero-subtitle', {
+                y: 30,
+                opacity: 0,
+                duration: 1,
+                delay: 0.6,
+                ease: 'power3.out'
+            });
+
+            // Projects Section - Scroll Triggered Animations
+            gsap.registerPlugin(ScrollTrigger);
+
+            // Animate bento cards with stagger and unique effects per card
+            gsap.from('.card-intro', {
+                scrollTrigger: {
+                    trigger: '.projects-section',
+                    start: 'top 80%',
+                    toggleActions: 'play none none reverse'
+                },
+                x: -100,
+                opacity: 0,
+                duration: 1,
+                ease: 'power3.out'
+            });
+
+            gsap.from('.card-metrics', {
+                scrollTrigger: {
+                    trigger: '.projects-section',
+                    start: 'top 80%',
+                    toggleActions: 'play none none reverse'
+                },
+                y: 100,
+                opacity: 0,
+                duration: 1,
+                delay: 0.2,
+                ease: 'power3.out'
+            });
+
+            gsap.from('.card-stack', {
+                scrollTrigger: {
+                    trigger: '.projects-section',
+                    start: 'top 80%',
+                    toggleActions: 'play none none reverse'
+                },
+                scale: 0.8,
+                opacity: 0,
+                duration: 1,
+                delay: 0.3,
+                ease: 'back.out(1.4)'
+            });
+
+            gsap.from('.card-showcase', {
+                scrollTrigger: {
+                    trigger: '.projects-section',
+                    start: 'top 80%',
+                    toggleActions: 'play none none reverse'
+                },
+                x: 100,
+                opacity: 0,
+                duration: 1,
+                delay: 0.4,
+                ease: 'power3.out'
+            });
+
+            gsap.from('.card-global', {
+                scrollTrigger: {
+                    trigger: '.projects-section',
+                    start: 'top 80%',
+                    toggleActions: 'play none none reverse'
+                },
+                y: -100,
+                opacity: 0,
+                duration: 1,
+                delay: 0.5,
+                ease: 'power3.out'
+            });
+
+            // Continuous floating animation for cards
+            gsap.to('.card-intro', {
+                y: -10,
+                duration: 2,
+                repeat: -1,
+                yoyo: true,
+                ease: 'sine.inOut'
+            });
+
+            gsap.to('.card-metrics', {
+                y: -15,
+                duration: 2.5,
+                repeat: -1,
+                yoyo: true,
+                ease: 'sine.inOut',
+                delay: 0.3
+            });
+
+            gsap.to('.card-global', {
+                y: -12,
+                duration: 2.2,
+                repeat: -1,
+                yoyo: true,
+                ease: 'sine.inOut',
+                delay: 0.6
+            });
+
+            // Animate spectrum bar
+            gsap.from('.spectrum-bar', {
+                scrollTrigger: {
+                    trigger: '.card-stack',
+                    start: 'top 70%'
+                },
+                scaleX: 0,
+                transformOrigin: 'left',
+                duration: 1.5,
+                ease: 'power3.out',
+                delay: 0.8
+            });
+
+            // Animate gauge chart with rotation
+            gsap.from('.gauge-chart', {
+                scrollTrigger: {
+                    trigger: '.card-metrics',
+                    start: 'top 70%'
+                },
+                rotation: -180,
+                opacity: 0,
+                duration: 1.2,
+                ease: 'power2.out',
+                delay: 0.5
+            });
+
+            gsap.from('.gauge-fill', {
+                scrollTrigger: {
+                    trigger: '.card-metrics',
+                    start: 'top 70%'
+                },
+                strokeDasharray: '0, 100',
+                duration: 2,
+                ease: 'power2.inOut',
+                delay: 1
+            });
+
+            // Animate big number counting up
+            gsap.from('.big-number', {
+                scrollTrigger: {
+                    trigger: '.card-metrics',
+                    start: 'top 70%'
+                },
+                textContent: '0k+',
+                duration: 2,
+                delay: 0.8,
+                snap: { textContent: 1 },
+                ease: 'power1.inOut'
+            });
+
+            // Animate map dots with pulse
+            gsap.from('.dot', {
+                scrollTrigger: {
+                    trigger: '.card-global',
+                    start: 'top 70%'
+                },
+                scale: 0,
+                opacity: 0,
+                duration: 0.6,
+                stagger: 0.15,
+                ease: 'back.out(2)'
+            });
+
+            // Floating UI elements in showcase
+            gsap.to('.ui-1', {
+                y: -20,
+                x: 10,
+                duration: 3,
+                repeat: -1,
+                yoyo: true,
+                ease: 'sine.inOut'
+            });
+
+            gsap.to('.ui-2', {
+                y: 15,
+                x: -10,
+                duration: 3.5,
+                repeat: -1,
+                yoyo: true,
+                ease: 'sine.inOut',
+                delay: 0.5
+            });
+
+            gsap.to('.ui-3', {
+                y: -10,
+                rotation: 5,
+                duration: 4,
+                repeat: -1,
+                yoyo: true,
+                ease: 'sine.inOut',
+                delay: 1
+            });
+
+            // Hover effects for cards
+            document.querySelectorAll('.bento-card').forEach(card => {
+                card.addEventListener('mouseenter', () => {
+                    gsap.to(card, {
+                        scale: 1.02,
+                        duration: 0.3,
+                        ease: 'power2.out'
+                    });
+                });
+
+                card.addEventListener('mouseleave', () => {
+                    gsap.to(card, {
+                        scale: 1,
+                        duration: 0.3,
+                        ease: 'power2.out'
+                    });
+                });
+            });
+
+            // Services Section - New Design Animations
+            // Animate background text with horizontal scroll
+            gsap.to('.services-bg-text', {
+                scrollTrigger: {
+                    trigger: '.services-section',
+                    start: 'top bottom',
+                    end: 'bottom top',
+                    scrub: 1
+                },
+                x: -200,
+                ease: 'none'
+            });
+
+            // Initial fade in for background text
+            gsap.from('.services-bg-text', {
+                scrollTrigger: {
+                    trigger: '.services-section',
+                    start: 'top 80%',
+                    toggleActions: 'play none none reverse'
+                },
+                scale: 0.8,
+                opacity: 0,
+                duration: 1.5,
+                ease: 'power2.out'
+            });
+
+            // Animate service cards with stagger
+            gsap.from('.service-card', {
+                scrollTrigger: {
+                    trigger: '.services-section',
+                    start: 'top 70%',
+                    toggleActions: 'play none none reverse'
+                },
+                y: 100,
+                opacity: 0,
+                duration: 1,
+                stagger: 0.2,
+                ease: 'power3.out'
+            });
+
+            // Animate service images
+            gsap.from('.service-image', {
+                scrollTrigger: {
+                    trigger: '.services-section',
+                    start: 'top 70%'
+                },
+                scale: 0.9,
+                opacity: 0,
+                duration: 0.8,
+                stagger: 0.2,
+                ease: 'back.out(1.2)',
+                delay: 0.3
+            });
+
+            gsap.from('.app-store-btn', {
+                scale: 0.9,
+                opacity: 0,
+                duration: 1,
+                delay: 0.8,
+                ease: 'elastic.out(1, 0.6)'
+            });
+
+            // Card Entrance
+            gsap.from('.glass-card', {
+                y: 100,
+                opacity: 0,
+                duration: 1.2,
+                delay: 0.5,
+                ease: 'power2.out'
+            });
+
+            gsap.from('.pill-1', {
+                x: -50,
+                opacity: 0,
+                duration: 1,
+                delay: 0.9,
+                ease: 'power2.out'
+            });
+
+            gsap.from('.pill-2', {
+                x: 50,
+                opacity: 0,
+                duration: 1,
+                delay: 1.1,
+                ease: 'power2.out'
+            });
+        });
+    </script>
+</body>
+
+</html>

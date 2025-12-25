@@ -1,0 +1,808 @@
+/* ===================================
+   IMPROPS PORTFOLIO - DESIGN SYSTEM
+   Forest & Mountain Theme
+   =================================== */
+
+/* === CSS RESET & BASE === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Color Palette - Forest & Mountain Theme */
+    --forest-green: #2d5016;
+    --forest-light: #4a7c2c;
+    --forest-bright: #6fb33f;
+    --mountain-blue: #4a7ba7;
+    --mountain-dark: #2c4a6b;
+    --mountain-light: #7ba7d4;
+    --sky-blue: #87ceeb;
+    --sky-light: #b0e0f6;
+    --sunset-orange: #ff8c42;
+    --sunset-pink: #ff6b9d;
+    --earth-brown: #8b5a3c;
+    --grass-green: #7ec850;
+    --snow-white: #f0f8ff;
+    --text-dark: #1a1a1a;
+    --text-light: #ffffff;
+    
+    /* Typography */
+    --font-heading: 'Outfit', sans-serif;
+    --font-body: 'Poppins', sans-serif;
+    
+    /* Spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+    --spacing-xl: 6rem;
+    
+    /* Transitions */
+    --transition-fast: 0.3s ease;
+    --transition-smooth: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background: linear-gradient(to bottom, #e8f5e9, #fff8e1);
+}
+
+/* === HEADER === */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+    transition: var(--transition-smooth);
+}
+
+.header .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, var(--forest-green), var(--mountain-blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 2px;
+}
+
+.nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    color: var(--text-dark);
+    text-decoration: none;
+    position: relative;
+    transition: var(--transition-fast);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--forest-bright), var(--mountain-blue));
+    transition: var(--transition-smooth);
+}
+
+.nav-link:hover {
+    color: var(--forest-bright);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* === HERO SECTION === */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ffffff" fill-opacity="0.1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,144C960,149,1056,139,1152,122.7C1248,107,1344,85,1392,74.7L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+    background-size: cover;
+    background-position: bottom;
+    animation: wave 15s ease-in-out infinite;
+}
+
+@keyframes wave {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+.hero-content {
+    text-align: center;
+    z-index: 10;
+    color: var(--text-light);
+}
+
+.hero-title {
+    font-family: var(--font-heading);
+    font-size: 4.5rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    animation: fadeInUp 1s ease;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin-bottom: 3rem;
+    opacity: 0.95;
+    animation: fadeInUp 1s ease 0.2s backwards;
+}
+
+.scroll-indicator {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    animation: fadeInUp 1s ease 0.4s backwards;
+}
+
+.scroll-indicator span {
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.scroll-arrow {
+    width: 30px;
+    height: 30px;
+    border-right: 3px solid white;
+    border-bottom: 3px solid white;
+    transform: rotate(45deg);
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: rotate(45deg) translateY(0); }
+    40% { transform: rotate(45deg) translateY(10px); }
+    60% { transform: rotate(45deg) translateY(5px); }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* === SCENE SECTIONS === */
+.scene {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scene-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+
+/* Scene Elements - Initial Hidden States */
+.scene-element {
+    position: absolute;
+    opacity: 0;
+    will-change: transform, opacity;
+}
+
+.scene-element img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Sky Background */
+.sky-bg {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.gradient-sky {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, 
+        var(--sky-light) 0%, 
+        var(--sky-blue) 50%, 
+        #ffd89b 100%);
+}
+
+.mountain-gradient {
+    background: linear-gradient(to bottom, 
+        #4facfe 0%, 
+        #00f2fe 40%, 
+        #ffd89b 100%);
+}
+
+/* Sun */
+.sun {
+    top: 10%;
+    right: 15%;
+    width: 150px;
+    height: 150px;
+    background: radial-gradient(circle, var(--sunset-orange), var(--sunset-pink));
+    border-radius: 50%;
+    box-shadow: 0 0 60px rgba(255, 140, 66, 0.6);
+    z-index: 2;
+}
+
+/* Clouds */
+.cloud {
+    background: white;
+    border-radius: 100px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    z-index: 3;
+}
+
+.cloud::before,
+.cloud::after {
+    content: '';
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+}
+
+.cloud-1 {
+    top: 15%;
+    left: 10%;
+    width: 120px;
+    height: 40px;
+}
+
+.cloud-1::before {
+    width: 50px;
+    height: 50px;
+    top: -25px;
+    left: 10px;
+}
+
+.cloud-1::after {
+    width: 60px;
+    height: 60px;
+    top: -30px;
+    right: 10px;
+}
+
+.cloud-2 {
+    top: 25%;
+    right: 20%;
+    width: 140px;
+    height: 45px;
+}
+
+.cloud-2::before {
+    width: 55px;
+    height: 55px;
+    top: -28px;
+    left: 15px;
+}
+
+.cloud-2::after {
+    width: 65px;
+    height: 65px;
+    top: -32px;
+    right: 15px;
+}
+
+.cloud-3 {
+    top: 35%;
+    left: 30%;
+    width: 100px;
+    height: 35px;
+}
+
+.cloud-3::before {
+    width: 45px;
+    height: 45px;
+    top: -22px;
+    left: 8px;
+}
+
+.cloud-3::after {
+    width: 50px;
+    height: 50px;
+    top: -25px;
+    right: 8px;
+}
+
+.cloud-4 {
+    top: 20%;
+    right: 25%;
+    width: 130px;
+    height: 42px;
+}
+
+.cloud-4::before {
+    width: 52px;
+    height: 52px;
+    top: -26px;
+    left: 12px;
+}
+
+.cloud-4::after {
+    width: 58px;
+    height: 58px;
+    top: -29px;
+    right: 12px;
+}
+
+.cloud-5 {
+    top: 30%;
+    left: 15%;
+    width: 110px;
+    height: 38px;
+}
+
+.cloud-5::before {
+    width: 48px;
+    height: 48px;
+    top: -24px;
+    left: 10px;
+}
+
+.cloud-5::after {
+    width: 54px;
+    height: 54px;
+    top: -27px;
+    right: 10px;
+}
+
+/* Mountains Far */
+.mountains-far {
+    bottom: 30%;
+    left: 0;
+    width: 100%;
+    height: 40%;
+    z-index: 4;
+}
+
+/* Trees Mid */
+.trees-mid {
+    bottom: 15%;
+    left: 10%;
+    width: 50%;
+    height: 45%;
+    z-index: 5;
+}
+
+/* Trees Front */
+.trees-front {
+    bottom: 10%;
+    right: 5%;
+    width: 40%;
+    height: 55%;
+    z-index: 6;
+}
+
+/* Wildlife */
+.wildlife {
+    bottom: 20%;
+    left: 35%;
+    width: 20%;
+    height: 15%;
+    z-index: 7;
+}
+
+/* Ground */
+.ground {
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 25%;
+    z-index: 8;
+}
+
+/* Mountain Peaks (CSS-based) */
+.mountain-peak {
+    z-index: 3;
+}
+
+.peak-1 {
+    bottom: 20%;
+    left: 5%;
+    width: 0;
+    height: 0;
+    border-left: 200px solid transparent;
+    border-right: 200px solid transparent;
+    border-bottom: 350px solid var(--mountain-dark);
+    filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.3));
+}
+
+.peak-1::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -200px;
+    width: 0;
+    height: 0;
+    border-left: 200px solid transparent;
+    border-right: 200px solid transparent;
+    border-bottom: 350px solid var(--mountain-blue);
+    opacity: 0.7;
+}
+
+.peak-2 {
+    bottom: 15%;
+    right: 15%;
+    width: 0;
+    height: 0;
+    border-left: 180px solid transparent;
+    border-right: 180px solid transparent;
+    border-bottom: 400px solid var(--mountain-blue);
+    filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.3));
+}
+
+.peak-2::after {
+    content: '';
+    position: absolute;
+    top: -50px;
+    left: -30px;
+    width: 60px;
+    height: 60px;
+    background: var(--snow-white);
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+.peak-3 {
+    bottom: 25%;
+    left: 35%;
+    width: 0;
+    height: 0;
+    border-left: 150px solid transparent;
+    border-right: 150px solid transparent;
+    border-bottom: 300px solid var(--mountain-light);
+    filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.2));
+}
+
+/* Pine Trees */
+.pine-group {
+    z-index: 6;
+}
+
+.group-1 {
+    bottom: 15%;
+    left: 20%;
+    width: 100px;
+    height: 150px;
+    background: linear-gradient(to bottom, var(--forest-green), var(--forest-light));
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+.group-1::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 40%;
+    width: 20%;
+    height: 30px;
+    background: var(--earth-brown);
+}
+
+.group-2 {
+    bottom: 12%;
+    right: 25%;
+    width: 120px;
+    height: 180px;
+    background: linear-gradient(to bottom, var(--forest-green), var(--forest-bright));
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+.group-2::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 42%;
+    width: 16%;
+    height: 35px;
+    background: var(--earth-brown);
+}
+
+/* Lake */
+.lake {
+    bottom: 8%;
+    left: 25%;
+    width: 50%;
+    height: 15%;
+    background: linear-gradient(to bottom, 
+        rgba(74, 123, 167, 0.8), 
+        rgba(44, 74, 107, 0.9));
+    border-radius: 50% 50% 0 0 / 20% 20% 0 0;
+    box-shadow: inset 0 -10px 30px rgba(0, 0, 0, 0.3);
+    z-index: 7;
+}
+
+/* Rocks */
+.rocks {
+    bottom: 5%;
+    left: 15%;
+    width: 80px;
+    height: 60px;
+    background: var(--earth-brown);
+    border-radius: 40% 60% 50% 50%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    z-index: 9;
+}
+
+.rocks::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    right: -30px;
+    width: 60px;
+    height: 50px;
+    background: #6b4423;
+    border-radius: 50% 40% 60% 40%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Scene Content */
+.scene-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 100;
+    color: var(--text-light);
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.scene-title {
+    font-family: var(--font-heading);
+    font-size: 4rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+}
+
+.scene-description {
+    font-size: 1.5rem;
+    font-weight: 300;
+    opacity: 0.95;
+}
+
+/* === ABOUT SECTION === */
+.about-section {
+    padding: var(--spacing-xl) var(--spacing-md);
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: var(--spacing-md);
+    background: linear-gradient(135deg, var(--forest-green), var(--mountain-blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.section-text {
+    text-align: center;
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin: 0 auto var(--spacing-lg);
+    line-height: 1.8;
+    color: var(--text-dark);
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+}
+
+.stat-item {
+    text-align: center;
+    padding: var(--spacing-md);
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: var(--transition-smooth);
+}
+
+.stat-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.stat-item h3 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, var(--forest-bright), var(--mountain-blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: var(--spacing-xs);
+}
+
+.stat-item p {
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    opacity: 0.8;
+}
+
+/* === CONTACT SECTION === */
+.contact-section {
+    padding: var(--spacing-xl) var(--spacing-md);
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: var(--text-light);
+    text-align: center;
+}
+
+.contact-section .section-title {
+    color: var(--text-light);
+    background: none;
+    -webkit-text-fill-color: var(--text-light);
+}
+
+.contact-section .section-text {
+    color: var(--text-light);
+    opacity: 0.95;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: var(--spacing-md);
+    padding: 1.2rem 3rem;
+    background: white;
+    color: var(--mountain-dark);
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: var(--transition-bounce);
+}
+
+.cta-button:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* === FOOTER === */
+.footer {
+    padding: var(--spacing-md);
+    background: var(--text-dark);
+    color: var(--text-light);
+}
+
+.footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+}
+
+.social-links {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+.social-link {
+    color: var(--text-light);
+    text-decoration: none;
+    transition: var(--transition-fast);
+}
+
+.social-link:hover {
+    color: var(--forest-bright);
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .scene-title {
+        font-size: 2.5rem;
+    }
+    
+    .scene-description {
+        font-size: 1.1rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .nav {
+        gap: 1rem;
+    }
+    
+    .nav-link {
+        font-size: 0.9rem;
+    }
+    
+    .logo h1 {
+        font-size: 1.5rem;
+    }
+    
+    .footer .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    /* Adjust scene elements for mobile */
+    .trees-mid,
+    .trees-front {
+        width: 60%;
+    }
+    
+    .peak-1,
+    .peak-2,
+    .peak-3 {
+        transform: scale(0.7);
+    }
+}
